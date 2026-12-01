@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "fastest_growing_roles": [
     {
       "role": "Accounting Assistant",
@@ -40,19 +40,19 @@
     "agile",
     "java",
     "azure",
-    "tableau",
     "sap",
+    "tableau",
     "javascript"
   ],
   "top_hiring_cities": [
     {
       "city": "Manila",
-      "count": 457,
+      "count": 461,
       "change_pct": 0
     },
     {
       "city": "Philippines",
-      "count": 233,
+      "count": 234,
       "change_pct": 0
     },
     {
@@ -72,11 +72,11 @@
     }
   ],
   "notable_shifts": [
-    "Manila leads hiring with 457 active listings.",
+    "Manila leads hiring with 461 active listings.",
     "excel is the most in-demand skill across all postings.",
     "36% of listings offer remote or hybrid work.",
-    "Median advertised salary: PHP 50,000–80,000/month."
+    "Median advertised salary: PHP 56,000–82,000/month."
   ],
   "salary_highlights": [],
-  "summary_text": "The Philippine job market currently has 928 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 36% of roles offer remote flexibility."
+  "summary_text": "The Philippine job market currently has 933 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 36% of roles offer remote flexibility."
 }
