@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "fastest_growing_roles": [
     {
       "role": "Accounting Assistant",
@@ -17,17 +17,17 @@
       "city": "Manila"
     },
     {
-      "role": "Data Analyst / BI Developer",
-      "change_pct": 0,
-      "city": "Manila"
-    },
-    {
-      "role": "Digital Marketing Associate",
-      "change_pct": 0,
-      "city": "Manila"
-    },
-    {
       "role": "Software Engineer (AI Training)",
+      "change_pct": 0,
+      "city": "Manila"
+    },
+    {
+      "role": "Senior Accountant",
+      "change_pct": 0,
+      "city": "Manila"
+    },
+    {
+      "role": "Head of Marketing",
       "change_pct": 0,
       "city": "Manila"
     }
@@ -41,18 +41,18 @@
     "agile",
     "sap",
     "azure",
-    "tableau",
-    "typescript"
+    "typescript",
+    "tableau"
   ],
   "top_hiring_cities": [
     {
       "city": "Manila",
-      "count": 490,
+      "count": 503,
       "change_pct": 0
     },
     {
       "city": "Philippines",
-      "count": 237,
+      "count": 238,
       "change_pct": 0
     },
     {
@@ -67,16 +67,16 @@
     },
     {
       "city": "Cebu City",
-      "count": 13,
+      "count": 14,
       "change_pct": 0
     }
   ],
   "notable_shifts": [
-    "Manila leads hiring with 490 active listings.",
+    "Manila leads hiring with 503 active listings.",
     "excel is the most in-demand skill across all postings.",
     "37% of listings offer remote or hybrid work.",
-    "Median advertised salary: PHP 62,000–84,000/month."
+    "Median advertised salary: PHP 68,500–84,500/month."
   ],
   "salary_highlights": [],
-  "summary_text": "The Philippine job market currently has 946 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 37% of roles offer remote flexibility."
+  "summary_text": "The Philippine job market currently has 959 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 37% of roles offer remote flexibility."
 }
