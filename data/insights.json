@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "fastest_growing_roles": [
     {
       "role": "Accounting Assistant",
@@ -17,7 +17,7 @@
       "city": "Manila"
     },
     {
-      "role": "Software Engineer (AI Training)",
+      "role": "Junior Data Analyst - Remote",
       "change_pct": 0,
       "city": "Manila"
     },
@@ -27,7 +27,7 @@
       "city": "Manila"
     },
     {
-      "role": "Head of Marketing",
+      "role": "Data Analyst Team Lead",
       "change_pct": 0,
       "city": "Manila"
     }
@@ -42,17 +42,17 @@
     "sap",
     "typescript",
     "azure",
-    "salesforce"
+    "git"
   ],
   "top_hiring_cities": [
     {
       "city": "Manila",
-      "count": 476,
+      "count": 482,
       "change_pct": 0
     },
     {
       "city": "Philippines",
-      "count": 226,
+      "count": 230,
       "change_pct": 0
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "city": "Cebu City",
-      "count": 14,
+      "count": 15,
       "change_pct": 0
     },
     {
@@ -72,11 +72,11 @@
     }
   ],
   "notable_shifts": [
-    "Manila leads hiring with 476 active listings.",
+    "Manila leads hiring with 482 active listings.",
     "excel is the most in-demand skill across all postings.",
-    "38% of listings offer remote or hybrid work.",
+    "37% of listings offer remote or hybrid work.",
     "Median advertised salary: PHP 68,500–84,500/month."
   ],
   "salary_highlights": [],
-  "summary_text": "The Philippine job market currently has 905 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 38% of roles offer remote flexibility."
+  "summary_text": "The Philippine job market currently has 907 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 37% of roles offer remote flexibility."
 }
