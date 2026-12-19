@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "fastest_growing_roles": [
     {
       "role": "Accounting Assistant",
@@ -22,12 +22,12 @@
       "city": "Manila"
     },
     {
-      "role": "Junior Data Analyst",
+      "role": "Data Analyst - Experience in Power BI and Phyton (Philippines)",
       "change_pct": 0,
       "city": "Manila"
     },
     {
-      "role": "Junior Data Analyst - Remote",
+      "role": "Administrative Coordinator",
       "change_pct": 0,
       "city": "Manila"
     }
@@ -38,31 +38,31 @@
     "python",
     "power bi",
     "agile",
-    "java",
     "git",
+    "java",
     "typescript",
-    "ci/cd",
+    "sap",
     "azure"
   ],
   "top_hiring_cities": [
     {
       "city": "Manila",
-      "count": 520,
+      "count": 527,
       "change_pct": 0
     },
     {
       "city": "Philippines",
-      "count": 251,
+      "count": 252,
       "change_pct": 0
     },
     {
       "city": "Pasig",
-      "count": 15,
+      "count": 16,
       "change_pct": 0
     },
     {
       "city": "Cebu City",
-      "count": 14,
+      "count": 15,
       "change_pct": 0
     },
     {
@@ -72,11 +72,11 @@
     }
   ],
   "notable_shifts": [
-    "Manila leads hiring with 520 active listings.",
+    "Manila leads hiring with 527 active listings.",
     "excel is the most in-demand skill across all postings.",
-    "40% of listings offer remote or hybrid work.",
-    "Median advertised salary: PHP 50,000–70,000/month."
+    "39% of listings offer remote or hybrid work.",
+    "Median advertised salary: PHP 50,000–75,000/month."
   ],
   "salary_highlights": [],
-  "summary_text": "The Philippine job market currently has 941 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 40% of roles offer remote flexibility."
+  "summary_text": "The Philippine job market currently has 944 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 39% of roles offer remote flexibility."
 }
