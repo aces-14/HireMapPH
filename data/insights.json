@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "fastest_growing_roles": [
     {
       "role": "Accounting Assistant",
@@ -17,17 +17,17 @@
       "city": "Manila"
     },
     {
-      "role": "Senior Accounting Specialist",
+      "role": "Data Analyst (Advance MS Excel/Google Sheets)",
       "change_pct": 0,
       "city": "Manila"
     },
     {
-      "role": "Data Analyst - Experience in Power BI and Phyton (Philippines)",
+      "role": "Junior Data Analyst",
       "change_pct": 0,
       "city": "Manila"
     },
     {
-      "role": "Administrative Coordinator",
+      "role": "Junior Data Analyst - Remote",
       "change_pct": 0,
       "city": "Manila"
     }
@@ -42,17 +42,22 @@
     "java",
     "typescript",
     "sap",
-    "azure"
+    "ci/cd"
   ],
   "top_hiring_cities": [
     {
       "city": "Manila",
-      "count": 527,
+      "count": 523,
       "change_pct": 0
     },
     {
       "city": "Philippines",
-      "count": 252,
+      "count": 250,
+      "change_pct": 0
+    },
+    {
+      "city": "Cebu City",
+      "count": 16,
       "change_pct": 0
     },
     {
@@ -61,22 +66,17 @@
       "change_pct": 0
     },
     {
-      "city": "Cebu City",
-      "count": 15,
-      "change_pct": 0
-    },
-    {
       "city": "Makati",
-      "count": 13,
+      "count": 12,
       "change_pct": 0
     }
   ],
   "notable_shifts": [
-    "Manila leads hiring with 527 active listings.",
+    "Manila leads hiring with 523 active listings.",
     "excel is the most in-demand skill across all postings.",
     "39% of listings offer remote or hybrid work.",
     "Median advertised salary: PHP 50,000–75,000/month."
   ],
   "salary_highlights": [],
-  "summary_text": "The Philippine job market currently has 944 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 39% of roles offer remote flexibility."
+  "summary_text": "The Philippine job market currently has 933 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 39% of roles offer remote flexibility."
 }
