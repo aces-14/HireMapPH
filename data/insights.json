@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "fastest_growing_roles": [
     {
       "role": "Accounting Assistant",
@@ -17,17 +17,17 @@
       "city": "Manila"
     },
     {
-      "role": "Data Analyst (Advance MS Excel/Google Sheets)",
+      "role": "Senior Accounting Specialist",
       "change_pct": 0,
       "city": "Manila"
     },
     {
-      "role": "Junior Data Analyst",
+      "role": "Software Engineer — Philippines",
       "change_pct": 0,
       "city": "Manila"
     },
     {
-      "role": "Junior Data Analyst - Remote",
+      "role": "Administrative Coordinator",
       "change_pct": 0,
       "city": "Manila"
     }
@@ -47,22 +47,22 @@
   "top_hiring_cities": [
     {
       "city": "Manila",
-      "count": 523,
+      "count": 514,
       "change_pct": 0
     },
     {
       "city": "Philippines",
-      "count": 250,
-      "change_pct": 0
-    },
-    {
-      "city": "Cebu City",
-      "count": 16,
+      "count": 249,
       "change_pct": 0
     },
     {
       "city": "Pasig",
       "count": 16,
+      "change_pct": 0
+    },
+    {
+      "city": "Cebu City",
+      "count": 15,
       "change_pct": 0
     },
     {
@@ -72,11 +72,11 @@
     }
   ],
   "notable_shifts": [
-    "Manila leads hiring with 523 active listings.",
+    "Manila leads hiring with 514 active listings.",
     "excel is the most in-demand skill across all postings.",
     "39% of listings offer remote or hybrid work.",
-    "Median advertised salary: PHP 50,000–75,000/month."
+    "Median advertised salary: PHP 50,000–80,000/month."
   ],
   "salary_highlights": [],
-  "summary_text": "The Philippine job market currently has 933 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 39% of roles offer remote flexibility."
+  "summary_text": "The Philippine job market currently has 922 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 39% of roles offer remote flexibility."
 }
