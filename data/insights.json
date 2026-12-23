@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "fastest_growing_roles": [
     {
       "role": "Accounting Assistant",
@@ -17,17 +17,17 @@
       "city": "Manila"
     },
     {
-      "role": "Junior Data Analyst - Remote",
+      "role": "Performance Marketing Manager",
       "change_pct": 0,
       "city": "Manila"
     },
     {
-      "role": "Data Analyst (Advance MS Excel/Google Sheets)",
+      "role": "Administrative Coordinator",
       "change_pct": 0,
       "city": "Manila"
     },
     {
-      "role": "Data Analyst - Experience in Power BI and Phyton (Philippines)",
+      "role": "Senior Accounting Specialist",
       "change_pct": 0,
       "city": "Manila"
     }
@@ -39,20 +39,20 @@
     "power bi",
     "agile",
     "git",
-    "java",
     "typescript",
-    "sap",
-    "ci/cd"
+    "java",
+    "ci/cd",
+    "sap"
   ],
   "top_hiring_cities": [
     {
       "city": "Manila",
-      "count": 518,
+      "count": 529,
       "change_pct": 0
     },
     {
       "city": "Philippines",
-      "count": 245,
+      "count": 246,
       "change_pct": 0
     },
     {
@@ -62,21 +62,21 @@
     },
     {
       "city": "Pasig",
-      "count": 16,
+      "count": 15,
       "change_pct": 0
     },
     {
       "city": "Makati",
-      "count": 11,
+      "count": 12,
       "change_pct": 0
     }
   ],
   "notable_shifts": [
-    "Manila leads hiring with 518 active listings.",
+    "Manila leads hiring with 529 active listings.",
     "excel is the most in-demand skill across all postings.",
     "39% of listings offer remote or hybrid work.",
-    "Median advertised salary: PHP 50,000–75,000/month."
+    "Median advertised salary: PHP 55,000–82,000/month."
   ],
   "salary_highlights": [],
-  "summary_text": "The Philippine job market currently has 924 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 39% of roles offer remote flexibility."
+  "summary_text": "The Philippine job market currently has 934 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 39% of roles offer remote flexibility."
 }
