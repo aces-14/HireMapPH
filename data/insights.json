@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "fastest_growing_roles": [
     {
       "role": "Accounting Assistant",
@@ -17,17 +17,17 @@
       "city": "Manila"
     },
     {
-      "role": "Data Analyst - Experience in Power BI and Phyton (Philippines)",
+      "role": "Marketing Specialist",
       "change_pct": 0,
       "city": "Manila"
     },
     {
-      "role": "Performance Marketing Manager",
+      "role": "Software Engineer",
       "change_pct": 0,
       "city": "Manila"
     },
     {
-      "role": "Senior Accounting Specialist",
+      "role": "Marketing Manager",
       "change_pct": 0,
       "city": "Manila"
     }
@@ -40,8 +40,8 @@
     "agile",
     "git",
     "ci/cd",
-    "sap",
     "java",
+    "sap",
     "azure"
   ],
   "top_hiring_cities": [
@@ -52,12 +52,12 @@
     },
     {
       "city": "Philippines",
-      "count": 227,
+      "count": 223,
       "change_pct": 0
     },
     {
       "city": "Cebu City",
-      "count": 19,
+      "count": 22,
       "change_pct": 0
     },
     {
@@ -66,8 +66,8 @@
       "change_pct": 0
     },
     {
-      "city": "Makati",
-      "count": 10,
+      "city": "Cebu",
+      "count": 9,
       "change_pct": 0
     }
   ],
@@ -78,5 +78,5 @@
     "Median advertised salary: PHP 70,000–90,000/month."
   ],
   "salary_highlights": [],
-  "summary_text": "The Philippine job market currently has 893 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 37% of roles offer remote flexibility."
+  "summary_text": "The Philippine job market currently has 891 active listings. Manila dominates with the most openings, while excel remains the most sought-after skill. 37% of roles offer remote flexibility."
 }
